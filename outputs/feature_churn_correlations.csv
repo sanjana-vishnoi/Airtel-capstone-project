@@ -1,0 +1,11 @@
+,corr_with_churned
+tenure_months,-0.1699
+monthly_charges_inr,0.2455
+support_calls_30d,0.2412
+autopay,-0.08
+tickets_90d,0.2838
+avg_resolution_hours,0.0041
+high_priority_tickets,0.1654
+usage_change_pct,-0.3045
+usage_3m_avg_gb,0.1576
+retention_offer_declined,0.8194
